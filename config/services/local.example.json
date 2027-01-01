@@ -1,0 +1,9 @@
+{
+  "name": "local",
+  "enabled": false,
+  "provider": "ollama",
+  "endpoint": "http://127.0.0.1:11434",
+  "model": "replace-with-installed-tag",
+  "context": 8192,
+  "capabilities": ["analyze", "extract"]
+}

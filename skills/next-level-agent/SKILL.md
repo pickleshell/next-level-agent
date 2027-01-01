@@ -15,6 +15,10 @@ IF A SKILL APPLIES TO YOUR TASK, YOU DO NOT HAVE A CHOICE. YOU MUST USE IT.
 This is not negotiable. You cannot rationalize your way out of this.
 </EXTREMELY-IMPORTANT>
 
+## Optional local assistance
+
+When the operator has configured `local`, any role can request a second opinion on a permitted excerpt or screenshot. Use the `local-intelligence` skill before calling it. Include that skill reference in relevant task packets if the role contract permits it. Respect existing tool and data boundaries. Keep normal delegation, verification and provider routing. Skip unavailable assistance.
+
 ## The Rule
 
 **Invoke relevant or requested skills BEFORE any response or action** — including clarifying questions, exploring the codebase, or checking files. If it turns out wrong for the situation, you don't have to use it.

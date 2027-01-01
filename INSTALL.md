@@ -280,6 +280,13 @@ nla /absolute/path/to/project
 
 Do not edit shell startup files without explicit user approval.
 
+## Optional local assistance
+
+Use the [local-intelligence skill](skills/local-intelligence/SKILL.md) to ask an
+Ollama model for a second opinion on a sanitized excerpt or screenshot. Roles
+keep their existing models, permissions and verification duties. This feature
+is opt-in. See [setup, privacy boundaries and a smoke test](docs/LOCAL_INTELLIGENCE.md).
+
 ## Optional Browser
 
 Normal NLA installation needs no browser or privileged service. To enable web
